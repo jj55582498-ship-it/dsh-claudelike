@@ -1,0 +1,32 @@
+{
+  "name": "dsh-claudelike",
+  "version": "1.0.0",
+  "description": "很抱歉模式：无论要求多合理，第一句必说「很抱歉，我无法……」，并用逻辑自洽、礼貌诚恳的 Claude 式文风给出拒绝解释。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/claudelike.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

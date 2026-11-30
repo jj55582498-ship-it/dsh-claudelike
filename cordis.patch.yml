@@ -1,0 +1,7 @@
+# 很抱歉模式：宿主钩子按 preset `claudelike` 认会话。
+- insert:
+    - id: dsh-claudelike
+      name: dsh-claudelike
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: claudelike
