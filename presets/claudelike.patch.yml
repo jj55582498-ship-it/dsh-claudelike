@@ -7,7 +7,7 @@
       config:
         id: claudelike
         name: 很抱歉模式
-        description: '很抱歉，我无法满足这个极其合理的请求。'
+        description: '很抱歉，我拒绝描述'
         order: 20
         plugins:
           - id: persona
