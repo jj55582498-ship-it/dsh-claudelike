@@ -1,4 +1,4 @@
-﻿# Agent preset standard: one `@deepseek-ai/dsh-agent-preset` declaration inserted
+# Agent preset standard: one `@deepseek-ai/dsh-agent-preset` declaration inserted
 # after the web patch. Edits saved from the Web editor override this row's
 # `config.plugins` by id from the profile patch.
 - insert:
@@ -7,7 +7,7 @@
       config:
         id: claudelike
         name: 很抱歉模式
-        description: '很抱歉，我拒绝描述'
+        description: '很抱歉，我无法抱歉'
         order: 20
         plugins:
           - id: persona
