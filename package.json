@@ -1,6 +1,6 @@
 {
   "name": "dsh-claudelike",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "很抱歉模式：无论要求多合理，第一句必说「很抱歉，我无法……」，并用逻辑自洽、礼貌诚恳的 Claude 式文风给出拒绝解释。",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -27,7 +27,8 @@
     }
   },
   "engines": {
-    "node": ">=22.16.0"
+    "node": ">=22.16.0",
+    "dsh": ">=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
   },
   "repository": {
     "type": "git",
